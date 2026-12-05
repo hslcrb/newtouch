@@ -4,7 +4,7 @@ import gsap from "gsap";
 import {ScrollTrigger} from "gsap/ScrollTrigger";
 import {MousePointer2,ArrowUpRight,Terminal,ShieldCheck,Workflow,Copy} from "lucide-react";
 import MotionLab from "./motion-lab";
-const commands="git clone https://github.com/hslcrb/newtouch.git\ncd newtouch\ngit checkout feat/newtouch-lab\nnpm install\nnpm run setup:browser\nnpm run mcp";
+const commands="git clone https://github.com/hslcrb/newtouch.git\ncd newtouch\nnpm install\nnpm run setup:browser\nnpm run mcp";
 // GSAP adaptation of the visual Spotlight pattern by ibelick on 21st.dev.
 function Spotlight({children,className=""}){
  const host=useRef(null),light=useRef(null);

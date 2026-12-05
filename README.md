@@ -9,7 +9,6 @@ Node.js 20.9+ 및 Git 필요. 현재는 소스 설치 방식이며 npm 레지스
 ```sh
 git clone https://github.com/hslcrb/newtouch.git
 cd newtouch
-git checkout feat/newtouch-lab
 npm install
 npm run setup:browser
 npm run mcp
