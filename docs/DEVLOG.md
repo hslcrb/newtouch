@@ -22,3 +22,10 @@
 - 독립 Chromium의 headless 통합 테스트와 전체 검증 명령 추가.
 - Node.js v22.16.0에서 GitHub 원본 blob과 일치하는 fixture.mjs 및 fixture.test.mjs를 실행: 2개 통과, 0개 실패.
 - 실행 환경에서 github.com DNS 조회에 실패했다. 의존성 설치, Chromium 통합 테스트 및 Next.js 빌드는 미실행. 실제 배포도 미실행.
+
+## 2026-12-05 · 정적 쇼케이스 배포 설정
+
+- Next.js 정적 내보내기(`output: export`) 설정 추가. 출력물은 `out/`에 생성하며, 로컬 정적 미리보기는 `npm start`를 사용한다.
+- Cloudflare Pages의 Git 연동을 사용하도록 설계: `main` 프로덕션, 빌드 전 fixture 테스트, Node.js 22, `out/` 출력. GitHub Actions를 추가하지 않는다.
+- 쇼케이스와 로컬 MCP 실행기의 배포 수명주기를 분리한다. 클라우드에는 정적 프런트엔드만 배포한다.
+- 배포 결과와 실제 확인 내역은 후속 기록에 남긴다.

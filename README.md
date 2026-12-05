@@ -43,3 +43,7 @@ npm run verify
 [개발기](docs/DEVLOG.md) · [디자인 레퍼런스](docs/DESIGN.md)
 
 `node scripts/setup.mjs`는 의존성과 Chromium을 설치합니다. `npm run verify`는 fixture 테스트, 브라우저 통합 테스트, Next.js 빌드를 차례대로 실행합니다.
+
+## 배포
+
+쇼케이스는 `npm run build`로 `out/`에 정적 생성됩니다. `npm start`로 빌드 결과를 로컬에서 확인할 수 있습니다. Cloudflare Pages 설정: GitHub `hslcrb/newtouch`, 프로덕션 `main`, 빌드 `npm test && npm run build`, 출력 `out`, Node.js 22. 로컬 MCP 프로세스는 배포 대상이 아닙니다.

@@ -9,7 +9,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
+    "start": "serve out",
     "mcp": "node mcp/server.mjs",
     "setup:browser": "playwright install chromium",
     "test": "node --test tests/*.test.mjs",
@@ -26,5 +26,8 @@
     "react-dom": "^19.2.0",
     "zod": "^3.25.76",
     "lucide-react": "^0.562.0"
+  },
+  "devDependencies": {
+    "serve": "14.2.4"
   }
 }
