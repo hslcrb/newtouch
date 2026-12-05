@@ -15,3 +15,10 @@
 - 레이아웃에서 참조하는 전역 스타일과 디자인 문서 추가.
 - 설치 안내의 기능 브랜치 체크아웃 제거, 기본 브랜치 기준으로 변경.
 - 전체 빌드·브라우저·MCP 통합 테스트는 미실행.
+
+## 2026-12-05 · 설치 및 검증
+
+- 셸에서 실행하는 Node.js 설치 스크립트 추가. Windows 및 POSIX용 npm 실행 분기.
+- 독립 Chromium의 headless 통합 테스트와 전체 검증 명령 추가.
+- Node.js v22.16.0에서 GitHub 원본 blob과 일치하는 fixture.mjs 및 fixture.test.mjs를 실행: 2개 통과, 0개 실패.
+- 실행 환경에서 github.com DNS 조회에 실패했다. 의존성 설치, Chromium 통합 테스트 및 Next.js 빌드는 미실행. 실제 배포도 미실행.
