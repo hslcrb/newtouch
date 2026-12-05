@@ -38,3 +38,12 @@
 - 최초 수동 실행 배포 ID: `fa28059f-e2ac-4533-90f1-5386601ef968`, 대상 커밋 `28774daf788eb2f5408f43a4758775b3e72b2929`.
 - Cloudflare가 저장소 복제, `npm test && npm run build`, 정적 파일 배포를 성공 처리했다. 완료 시각: 2026-12-05 20:15:47 KST.
 - 로컬 MCP 통합 테스트 및 별도 브라우저 실기기 시각 검증은 이번 배포에서 수행하지 않았다.
+
+
+## 2026-12-05 · 커스텀 도메인 연결
+
+- 프로덕션 쇼케이스의 커스텀 호스트명으로 `newtouch.rhee.life`를 선택했다.
+- Cloudflare Pages 프로젝트 `newtouch`에 커스텀 도메인을 등록했다. `rhee.life` DNS 존이 활성 상태이며 동일 이름의 기존 DNS 레코드가 없음을 확인했다.
+- CNAME `newtouch.rhee.life` → `newtouch-7ob.pages.dev` 생성 및 재조회 확인. Cloudflare 프록시 활성화, TTL 자동.
+- Pages 도메인 소유권 검증(verification)은 `active`, HTTP 인증서 검증(validation) 및 도메인 전체 상태는 확인 시점에 `pending`이다. 최종 HTTPS 접속은 아직 검증되지 않았다.
+- `main` 기반 기존 Git 자동 배포 설정은 변경하지 않았다. 기존 Pages 주소는 유지한다.
