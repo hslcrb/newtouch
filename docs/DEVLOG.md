@@ -29,3 +29,12 @@
 - Cloudflare Pages의 Git 연동을 사용하도록 설계: `main` 프로덕션, 빌드 전 fixture 테스트, Node.js 22, `out/` 출력. GitHub Actions를 추가하지 않는다.
 - 쇼케이스와 로컬 MCP 실행기의 배포 수명주기를 분리한다. 클라우드에는 정적 프런트엔드만 배포한다.
 - 배포 결과와 실제 확인 내역은 후속 기록에 남긴다.
+
+## 2026-12-05 · 프로덕션 배포
+
+- Cloudflare Pages 프로젝트 `newtouch` 생성 및 GitHub `hslcrb/newtouch` 연결 완료.
+- 공개 주소: https://newtouch-7ob.pages.dev
+- `main` 자동 프로덕션 배포 활성화 확인. 프리뷰 브랜치 자동 배포와 PR 댓글은 비활성화했다.
+- 최초 수동 실행 배포 ID: `fa28059f-e2ac-4533-90f1-5386601ef968`, 대상 커밋 `28774daf788eb2f5408f43a4758775b3e72b2929`.
+- Cloudflare가 저장소 복제, `npm test && npm run build`, 정적 파일 배포를 성공 처리했다. 완료 시각: 2026-12-05 20:15:47 KST.
+- 로컬 MCP 통합 테스트 및 별도 브라우저 실기기 시각 검증은 이번 배포에서 수행하지 않았다.
