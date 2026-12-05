@@ -9,8 +9,7 @@ Node.js 20.9+ 및 Git 필요. 현재는 소스 설치 방식이며 npm 레지스
 ```sh
 git clone https://github.com/hslcrb/newtouch.git
 cd newtouch
-npm install
-npm run setup:browser
+node scripts/setup.mjs
 npm run mcp
 ```
 
@@ -35,8 +34,12 @@ MCP는 사용자 PC에서 실행되고 표준 입출력(stdio)으로만 통신�
 npm run dev
 npm run build
 npm test
+npm run test:browser
+npm run verify
 ```
 
 쇼케이스는 로컬 실행기와 분리되며 실제 브라우저를 조작하지 않는다. 커서 모션은 시각적 시뮬레이션이다.
 
 [개발기](docs/DEVLOG.md) · [디자인 레퍼런스](docs/DESIGN.md)
+
+`node scripts/setup.mjs`는 의존성과 Chromium을 설치합니다. `npm run verify`는 fixture 테스트, 브라우저 통합 테스트, Next.js 빌드를 차례대로 실행합니다.

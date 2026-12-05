@@ -2,6 +2,8 @@ import { chromium } from "playwright";
 import { FIXTURE, assertAction } from "./fixture.mjs";
 
 export class Lab {
+  #headless;
+  constructor({ headless = false } = {}) { this.#headless = headless; }
   #browser;
   #context;
   #page;
@@ -16,7 +18,7 @@ export class Lab {
     await this.#dispose();
     try {
       // Separate ephemeral profile, no CDP attach, no user cookies.
-      this.#browser = await chromium.launch({ headless: false });
+      this.#browser = await chromium.launch({ headless: this.#headless });
       this.#context = await this.#browser.newContext({ serviceWorkers: "block", acceptDownloads: false });
       await this.#context.route("**/*", route => route.abort());
       this.#page = await this.#context.newPage();
